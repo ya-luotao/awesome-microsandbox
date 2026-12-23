@@ -86,6 +86,7 @@ Entries marked *Experimental* are described by their authors as alpha, pre-relea
 - [Construct CLI](https://github.com/EstebanForge/construct-cli) - Single-binary sandbox preloaded with AI agents, using microVMs by default.
 - [Firebrick](https://github.com/wmeints/firebrick) - Per-project VMs for terminal agents and for IDE agents over SSH.
 - [GSA TTS Agentic Coding Quickstart](https://github.com/GSA-TTS/agentic-coding-quickstart) - USAi coding-agent quickstart with sandbox isolation.
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Coding agent runner with private Git copies and branch review on the host.
 - [llmman](https://github.com/llmmanorg/llmman) - Runs coding agents on any model, with an optional microVM sandbox.
 - [mbx](https://github.com/nao23/mbx) - Disposable Claude Code VMs with domain allowlists and host-side secrets.
 - [microsandbox-ai](https://github.com/ssadedin/microsandbox-ai) - Claude Code and Pi launchers with host-side credential substitution.
